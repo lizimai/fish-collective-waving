@@ -1,0 +1,22 @@
+# Data - raw and processed data stay local (too large / regeneratable)
+data/raw/
+data/processed/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter / Marimo
+.ipynb_checkpoints/
+*.ipynb
+__marimo__/
+
+# OS
+.DS_Store
+
+# Claude Code local settings
+.claude/
