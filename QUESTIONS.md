@@ -54,3 +54,6 @@ All stimulus trials within a session share the session start time — no per-tri
 - Individual fish tracking data (body size variance per session)
 - GPS coordinates per site
 - Actual session end times or per-frame timestamps for May 15–26
+- Waving characteristics: more than just wave counts
+- Time effects on the wave counts incorporate in the analysis
+- Site information with polarisation
