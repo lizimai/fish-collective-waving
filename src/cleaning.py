@@ -232,6 +232,9 @@ def clean_o2_temp():
 
     df["recid"] = df["datetime"].map(_lookup_recid)
 
+    # ── Step 4: add site via recid lookup ─────────────────────────────────────
+    df = df.merge(sessions[["recid", "site"]], on="recid", how="left")
+
     # ── Output A: o2_temp_clean ───────────────────────────────────────────────
     paths.CLEAN.mkdir(parents=True, exist_ok=True)
     df.to_parquet(paths.CLEAN_O2_TEMP, index=False)
